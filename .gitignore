@@ -1,0 +1,5 @@
+.env
+*.rdp
+__pycache__/
+*.pyc
+.venv/
